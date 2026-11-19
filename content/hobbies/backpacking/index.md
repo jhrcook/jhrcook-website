@@ -36,7 +36,7 @@ Below are some photos from my backpacking trips followed by a collection of back
 
 ## Blog Posts
 
-{{< article link="/jhrcook-website/posts/2026-07-02_golden-trout-wilderness/" showSummary=true compactSummary=true >}}
+{{< article link="/posts/2026-07-02_golden-trout-wilderness/" showSummary=true compactSummary=true >}}
 
 ## Gear
 
