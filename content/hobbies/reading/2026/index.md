@@ -407,6 +407,19 @@ Without this definition of terms, it was difficult to fully engage with the mate
 My suspicion is that were I to re-read the book more carefully, I could pull out a few different definitions of free will that Sapolsky employed.
 In the end, if you have free will, it is an interesting half of a book; if you don’t, why bother?
 
+<a style="float: left; padding-right: 15px"><img border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1405136931l/76620._SX98_.jpg"/></a>
+
+## *Watership Down*
+
+**Richard Adams** <br>
+Rating: 4.25 / 5
+
+Having finished this novel, I'm amazed by the amount of life and personality that the author infused into this collection of rabbits.
+It's singularly impressed with how Adams made us care about and understand these rabbits while not just making them into effectively human characters.
+While making these characters relatable, Adams retained their rabbit nature and habits.
+Otherwise, this is a delightful, episodic odyssey of a motley crew of rabbits on a handful of adventures.
+It's the perfect book to enjoy with a warm cup of coffee on a cold morning.
+
 <!-- <a style="float: left; padding-right: 15px"><img border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1460910417l/28260588._SX98_.jpg"/></a>
 
 ## *Title*
@@ -420,4 +433,4 @@ Text. -->
 
 **Currently reading:**
 
-1. *Watership Down* by Richard Adams
+1. *1776* by David McCullough
