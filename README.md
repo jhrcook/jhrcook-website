@@ -2,7 +2,7 @@
 
 [![Deploy Hugo site to Pages](https://github.com/jhrcook/jhrcook-website/actions/workflows/gh-pages.yaml/badge.svg)](https://github.com/jhrcook/jhrcook-website/actions/workflows/gh-pages.yaml)
 [![Netlify Status](https://api.netlify.com/api/v1/badges/476d73fd-0900-4ce7-9f2c-f06ba76fceb6/deploy-status)](https://app.netlify.com/sites/joshuacook/deploys)
-![](https://img.shields.io/badge/Hugo-Academic-FF4088?logo=hugo)
+![hugo-academic-shield](https://img.shields.io/badge/Hugo-Academic-FF4088?logo=hugo)
 
 Built with [Hugo](https://gohugo.io) using the [Blowfish](https://blowfish.page) theme.
 
@@ -50,5 +50,5 @@ Finally, set the desired version of Hugo in the [netlify.toml](./netlify.toml) a
 
 Last performed:
 
-- May 10, 2026
-- Hugo version: 0.160.1
+- August 15, 2026
+- Hugo version: 0.164.0
