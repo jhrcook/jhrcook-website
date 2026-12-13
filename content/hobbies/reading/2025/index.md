@@ -5,16 +5,6 @@ date: 2025-01-01
 lastmod: 2025-12-31
 ---
 
-My favorites of the 37 books I read this year (links to the respective review below):
-
-1. [*Undaunted Courage*](#undaunted-courage)
-2. [*Shadow Divers*](#shadow-divers)
-3. [*Rocket Men*](#rocket-men)
-4. [*Operation Mincemeat*](#operation-mincemeat1)
-5. [*Michelangelo and the Pope’s Ceiling*](#michelangelo-and-the-popes-ceiling)
-
----
-
 <a style="float: left; padding-right: 15px"><img border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1460910417l/28260588._SX98_.jpg"/></a>
 
 ## *Mad Enchantment*

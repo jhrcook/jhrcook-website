@@ -64,6 +64,8 @@ I don't claim to have undergone this experience, but I appreciated this novel an
 
 ## Year-end Reviews
 
+{{< article link="/posts/2025-12-31_2025-book-review/" >}}
+<br>
 {{< article link="/posts/2024-12-29_2024-book-review/" >}}
 <br>
 {{< article link="/posts/2023-12-31_2023-book-review/" >}}
