@@ -420,6 +420,19 @@ While making these characters relatable, Adams retained their rabbit nature and 
 Otherwise, this is a delightful, episodic odyssey of a motley crew of rabbits on a handful of adventures.
 It's the perfect book to enjoy with a warm cup of coffee on a cold morning.
 
+<a style="float: left; padding-right: 15px"><img border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1306787560l/1067._SX98_.jpg"/></a>
+
+## *1776*
+
+**David McCullough** <br>
+Rating: 4.25 / 5
+
+This was an enjoyable, compact, focussed history of the first few battles of the Revolutionary War during the founding of the United States.
+McCullough does a superb job of providing a high-level overview, background context, and key details in a readable, moderately fast-paced history book.
+While the war continued for several years after 1776, I like the McCullough stays focussed on just that one year; this allowed him to provide details of the battles, strategy, and consequences of key battles without creating a thousand page book that few would read.
+As a former Boston resident, the first half of the book is great fun because it takes place in many of the famous landmarks around the city.
+I wish I had read this book while I still lived there because one could easily do a walking tour based on this book.
+
 <!-- <a style="float: left; padding-right: 15px"><img border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1460910417l/28260588._SX98_.jpg"/></a>
 
 ## *Title*
@@ -433,4 +446,4 @@ Text. -->
 
 **Currently reading:**
 
-1. *1776* by David McCullough
+1. ** by
